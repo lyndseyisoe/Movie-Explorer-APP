@@ -1,0 +1,92 @@
+body {
+font-family: Verdana, Geneva, Tahoma, sans-serif;
+margin: 0;
+background-image: url("https://i0.wp.com/picjumbo.com/wp-content/uploads/modern-crystal-cubes-3d-glass-background-free-photo.jpeg?w=2210&quality=70");
+background-size: cover;
+background-position: center;
+color: #FBE4D8;
+}
+
+
+body::before {
+content: "";
+position: fixed;
+inset: 0;
+background: rgba(0,0,0,0.4);
+z-index: -1;
+}
+
+h1 {
+text-align: center;
+margin-top: 20px;
+font-style: italic;
+}
+
+.search-container {
+text-align: center;
+margin: 20px;
+}
+
+input {
+padding: 10px;
+width: 250px;
+border-radius: 8px;
+border: none;
+}
+
+button {
+padding: 10px 15px;
+cursor: pointer;
+border-radius: 8px;
+border: none;
+background-color: #DC586D;
+color: #FBE4D8;
+font-weight: bold;
+}
+
+button:hover {
+background-color: black;
+}
+
+
+.main-container {
+display: flex;
+gap: 20px;
+padding: 20px;
+}
+
+.movies-grid {
+flex: 2;
+display: grid;
+grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+gap: 15px;
+}
+
+
+.movie {
+background: #DC586D;
+padding: 10px;
+border-radius: 10px;
+text-align: center;
+transition: transform 0.2s;
+cursor: pointer;
+}
+
+.movie:hover {
+transform: scale(1.05);
+}
+
+.movie img {
+width: 100%;
+border-radius: 8px;
+}
+
+
+.details-panel {
+flex: 1;
+background: rgba(255,255,255,0.9);
+color: black;
+padding: 15px;
+border-radius: 10px;
+}
+
